@@ -1,6 +1,33 @@
 {
   "runs": [
     {
+      "date": "2027-01-01",
+      "result": "pass",
+      "task": "Search for a coffee shop, open the first result, and read its rating, review count, category, price and open status",
+      "platform": "android",
+      "device": "Samsung Galaxy A13 (SM-A135F)",
+      "os_version": "Android 14 (API 34)",
+      "app_version": "26.50.01.1037654286"
+    },
+    {
+      "date": "2027-01-01",
+      "result": "pass",
+      "task": "Get driving directions from IIT Delhi to Connaught Place and read the duration, distance and route name",
+      "platform": "android",
+      "device": "Samsung Galaxy A13 (SM-A135F)",
+      "os_version": "Android 14 (API 34)",
+      "app_version": "26.50.01.1037654286"
+    },
+    {
+      "date": "2027-01-01",
+      "result": "pass",
+      "task": "Check wheelchair accessibility for Red Fort",
+      "platform": "android",
+      "device": "Samsung Galaxy A13 (SM-A135F)",
+      "os_version": "Android 14 (API 34)",
+      "app_version": "26.50.01.1037654286"
+    },
+    {
       "date": "2026-12-31",
       "result": "pass",
       "task": "Open a place sheet in Google Maps on Android signed out, expand Reviews via half-sheet swipe up, confirm 3-target Tickets ambiguity, Search reviews desc-to-text transition next to Clear and duplicate review body nodes, dual-checked Tickets plus Lowest sort retention, and Filters -> Clear (resetting to Most relevant while staying open) -> Lowest -> Apply clearing Tickets.",
